@@ -68,7 +68,7 @@ manifest:
     - name: zephyr
       repo-path: sdk-zephyr
       remote: prsi98
-      revision: 87e46e31a77ab87810750cc842d3fff3eff2c4e0
+      revision: ceba7d88d8ee8f06d8f07c5971763619c8174779
       import:
         # In addition to the zephyr repository itself, NCS also
         # imports the contents of zephyr/west.yml at the above
