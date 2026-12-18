@@ -1,0 +1,21 @@
+/*
+ * Copyright (c) 2026 Nordic Semiconductor ASA
+ *
+ * SPDX-License-Identifier: LicenseRef-Nordic-5-Clause
+ */
+
+/* Wi-Fi transmit power ceilings for 6 GHz, supported only by the nRF7120E. */
+&wifi {
+	wifi-max-tx-pwr-6g-band1-mcs0 = <20>;
+	wifi-max-tx-pwr-6g-band1-mcs7 = <15>;
+	wifi-max-tx-pwr-6g-band2-mcs0 = <20>;
+	wifi-max-tx-pwr-6g-band2-mcs7 = <15>;
+	wifi-max-tx-pwr-6g-band3-mcs0 = <20>;
+	wifi-max-tx-pwr-6g-band3-mcs7 = <15>;
+	wifi-max-tx-pwr-6g-band4-mcs0 = <20>;
+	wifi-max-tx-pwr-6g-band4-mcs7 = <15>;
+	wifi-max-tx-pwr-6g-band5-mcs0 = <20>;
+	wifi-max-tx-pwr-6g-band5-mcs7 = <15>;
+	wifi-max-tx-pwr-6g-band6-mcs0 = <20>;
+	wifi-max-tx-pwr-6g-band6-mcs7 = <15>;
+};
