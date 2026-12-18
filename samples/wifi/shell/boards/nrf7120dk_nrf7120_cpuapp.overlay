@@ -19,3 +19,5 @@
 &wifi {
 	status = "okay";
 };
+
+#include "nrf7120dk_tx_pwr_2g_5g.dtsi"
