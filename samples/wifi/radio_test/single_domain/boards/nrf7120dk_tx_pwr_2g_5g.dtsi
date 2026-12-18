@@ -1,0 +1,18 @@
+/*
+ * Copyright (c) 2026 Nordic Semiconductor ASA
+ *
+ * SPDX-License-Identifier: LicenseRef-Nordic-5-Clause
+ */
+
+/* Wi-Fi transmit power ceilings for 2.4 GHz and 5 GHz on the nRF7120 DK. */
+&wifi {
+	wifi-max-tx-pwr-2g-dsss = <20>;
+	wifi-max-tx-pwr-2g-mcs0 = <20>;
+	wifi-max-tx-pwr-2g-mcs7 = <19>;
+	wifi-max-tx-pwr-5g-low-mcs0 = <20>;
+	wifi-max-tx-pwr-5g-low-mcs7 = <17>;
+	wifi-max-tx-pwr-5g-mid-mcs0 = <20>;
+	wifi-max-tx-pwr-5g-mid-mcs7 = <17>;
+	wifi-max-tx-pwr-5g-high-mcs0 = <20>;
+	wifi-max-tx-pwr-5g-high-mcs7 = <17>;
+};
